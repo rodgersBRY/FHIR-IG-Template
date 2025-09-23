@@ -6,22 +6,21 @@
 # │  specific packageId is also provided in this file.                                             │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 
-
-id: your.package.id
-canonical: http://your.canonical.url/fhir
-url: http://your.canonical.url/fhir/ImplementationGuide/your.package.id
-name: YourIgComputableName
-title: "Your IG Title"
-description: A sample FHIR Implementation Guide to create capacity among the community.
+id: mawira.fhir-template.ig
+canonical: http://mawirab.com/fhir
+url: http://mawirab.com/fhir/ImplementationGuide/mawira.fhir-template.ig
+name: MawiraIG
+title: "Mawira Starter IG"
+description: A new starter IG as I learn about FHIR profiles and resources.
 status: active
 license: CC0-1.0
-date: 2025-07-01
+date: 2025-10-23
 version: 1.0.0
 
 # Although fhirVersions is 0..* in the ImplementationGuide resource
 # it can be a single item OR and array here, but the current tooling 
 # only supports one FHIR version per Implementation Guide
-fhirVersion: 4.0.1
+fhirVersion: 5.0.0
 
 # The following two lines correspond to items that used to be in
 # ig.ini but were moved to IG.definition.parameter. For
@@ -37,16 +36,16 @@ releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | re
 # as IG.publisher.  The contact details and/or additional publishers
 # will be translated into IG.contact values.
 publisher:
-  name: Your Organization 
-  url: https://organization.url/
-  email: info@someorg.org
+  name: Washington State University
+  url: https://wsu.edu/
+  email: mawira.brian@wsu.edu
 
 # ContactDetail is required by the template.
 contact:
-  - name: Richard Langford
+  - name: Brian Mawira
     telecom:
       - system: email
-        value: richard.langford@jembi.org
+        value: mawira.brian@wsu.edu
         use: work
 
 # The jurisdiction can be a single item or a list. The FHIR Shorthand
